@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grunder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Lär dig Webbutveckling</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Hem</a></li>
+            <li class="dropdown">
+                <a href="index.html" class="dropbtn">Lär dig &#9662;</a>
+                <div class="dropdown-content">
+                    <a href="index2.html">Grunderna</a>
+                    <a href="index3.html">Historia</a>
+                    <a href="index4.html">Tillgänglighet</a>
+                    <a href="index5.html">DOM</a>
+                </div>
+            </li>
+            <li><a href="index6.html">Kontakt</a></li>
+        </ul>
+    </nav>  
+
+    <div class="side-nav-layout">
+        
+        <aside class="side-nav-sidebar">
+            <h3 class="side-nav-title">Innehåll</h3>
+            <ul class="side-nav-list">
+                <li><a href="#meta">Meta</a></li>
+                <li><a href="#semantiska">Semantiska element</a></li>
+                <li><a href="#text">Text & Rubriker</a></li>
+                <li><a href="#layout-html">Layout (HTML)</a></li>
+                <li><a href="#typsnitt">Typsnitt & stilar (CSS)</a></li>
+                <li><a href="#farger">Färger (CSS)</a></li>
+                <li><a href="#layout-css">Layout (CSS)</a></li>
+                <li><a href="#storlek">Storlek & marginal (CSS)</a></li>
+                <li><a href="#effekter">Effekter (CSS)</a></li>
+            </ul>
+        </aside>
+
+        <main class="side-nav-main-content">
+            <div class="table-container">
+
+                <article class="info-block" id="meta">
+                    <h2>Meta</h2>
+                    <table>
+                        <tr>
+                            <td>&lt;!DOCTYPE&gt;</td>
+                            <td>Denna deklaration specificerar vilken version av HTML som används i dokumentet.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;html&gt;</td>
+                            <td>Rotelementet i ett HTML-dokument som innehåller alla andra element.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;head&gt;</td>
+                            <td>En behållare för metadata om dokumentet, såsom titeln, länkar till stilmallar och metataggar.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;title&gt;</td>
+                            <td>Definierar titeln på HTML-dokumentet, som visas i webbläsarens titelrad eller flik.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;style&gt;</td>
+                            <td>Används för att bädda in CSS (Cascading Style Sheets) i ett HTML-dokument.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;link&gt;</td>
+                            <td>Specificerar externa resurser, som CSS-filer, att användas i dokumentet.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;body&gt;</td>
+                            <td>Huvudinnehållsområdet i HTML-dokumentet där text, bilder och annat innehåll visas.</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <article class="info-block" id="semantiska">
+                    <h2>Semantiska element</h2>
+                    <table>
+                        <tr>
+                            <td>&lt;main&gt;</td>
+                            <td>Representerar huvudinnehållet i dokumentet, och det skall endast finnas ett &lt;main&gt;-element på varje HTML-sida.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;header&gt;</td>
+                            <td>Innehåller vanligtvis introducerande innehåll eller en webbplatslogotyp och navigation som rör hela webbplatsen.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;section&gt;</td>
+                            <td>Delar upp innehållet i avsnitt, ofta med en rubrik, och används för att gruppera relaterat innehåll.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;footer&gt;</td>
+                            <td>Innehåller vanligtvis information om företaget/skaparen, upphovsrätt eller kontaktuppgifter.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;article&gt;</td>
+                            <td>Representerar en fristående del av innehåll som kan distribueras och återanvändas oberoende.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;aside&gt;</td>
+                            <td>Innehåller innehåll som är delvis relaterat till huvudinnehållet, ofta används för sidofält.</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <article class="info-block" id="text">
+                    <h2>Text & Rubriker</h2>
+                    <table>
+                        <tr>
+                            <td>&lt;a&gt;</td>
+                            <td>Skapar hyperlänkar till andra webbsidor eller resurser.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;span&gt;</td>
+                            <td>En generisk behållare som används för att applicera stilar eller skript på en specifik del av texten.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;p&gt;</td>
+                            <td>Representerar ett stycke text.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;h1&gt; … &lt;h6&gt;</td>
+                            <td>Definierar olika nivåer av rubriker, med &lt;h1&gt; som den högsta och &lt;h6&gt; som den lägsta.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;ol&gt;</td>
+                            <td>Skapar en ordnad (numrerad) lista.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;ul&gt;</td>
+                            <td>Skapar en oordnad (punktlista) lista.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;li&gt;</td>
+                            <td>Definierar ett listobjekt inom en ordnad eller oordnad lista.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;strong&gt;</td>
+                            <td>Renderar text i fet stil men är reserverat för SEO-nyckelord.</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;em&gt;</td>
+                            <td>Betonar text genom att rendera den i kursiv stil.</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <article class="info-block" id="layout-html">
+                    <h2>Layout (HTML)</h2>
+                    <table>
+                        <tr>
+                            <td>&lt;div&gt;</td>
+                            <td>En allmän behållare som används för att gruppera och formge element, ofta för layoutändamål eller för att applicera CSS-stilar.</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <article class="info-block" id="typsnitt">
+                    <h2>Typsnitt & stilar (CSS)</h2>
+                    <table>
+                        <tr>
+                            <td>font-family</td>
+                            <td>Specificerar föredragna typsnittsfamiljer för text.</td>
+                        </tr>
+                        <tr>
+                            <td>font-weight</td>
+                            <td>Bestämmer tjockleken på tecken i ett typsnitt, som fetstil.</td>
+                        </tr>
+                        <tr>
+                            <td>font-style</td>
+                            <td>Sätt en stil som t.ex. bold eller italic.</td>
+                        </tr>
+                        <tr>
+                            <td>font-size</td>
+                            <td>Anger storleken på texten inom ett element.</td>
+                        </tr>
+                        <tr>
+                            <td>text-decoration</td>
+                            <td>Kontrollerar dekorationen av text, som underline, overline eller line-through.</td>
+                        </tr>
+                        <tr>
+                            <td>text-transform</td>
+                            <td>Ändrar texten till versaler eller gemener.</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <article class="info-block" id="farger">
+                    <h2>Färger (CSS)</h2>
+                    <table>
+                        <tr>
+                            <td>color</td>
+                            <td>Definierar färgen på texten.</td>
+                        </tr>
+                        <tr>
+                            <td>background-color</td>
+                            <td>Sätter bakgrundsfärgen för ett element.</td>
+                        </tr>
+                        <tr>
+                            <td>background-image</td>
+                            <td>Sätter en linear-gradient eller bakgrundsbild.</td>
+                        </tr>
+                        <tr>
+                            <td>background</td>
+                            <td>Sätter en bakrundsfärg, linear-gradient eller bild.</td>
+                        </tr>
+                        <tr>
+                            <td>linear-gradient(...)</td>
+                            <td>Skapar en övertoningsbakgrund för ett element.</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <article class="info-block" id="layout-css">
+                    <h2>Layout (CSS)</h2>
+                    <table>
+                        <tr>
+                            <td>position</td>
+                            <td>Definierar ett elements positionssättning på webbsidan.</td>
+                        </tr>
+                        <tr>
+                            <td>inset</td>
+                            <td>Bestämmer avståndet från ett elements kant till dess föräldraelement.</td>
+                        </tr>
+                        <tr>
+                            <td>top, right, bottom, left</td>
+                            <td>Definierar avståndet från ett elements kant till dess föräldraelement, riktat mot respektive kant (överkant, högerkant, underkant, vänsterkant).</td>
+                        </tr>
+                        <tr>
+                            <td>display</td>
+                            <td>Anger hur ett element ska visas på webbsidan.</td>
+                        </tr>
+                        <tr>
+                            <td>justify-content</td>
+                            <td>Används med flexbox för att justera objekt längs huvudaxeln.</td>
+                        </tr>
+                        <tr>
+                            <td>align-items</td>
+                            <td>Används med flexbox/CSS Grid för att justera objekt längs tväraxeln.</td>
+                        </tr>
+                        <tr>
+                            <td>flex-direction</td>
+                            <td>Sätter avståndet mellan objekt i en flex-container.</td>
+                        </tr>
+                        <tr>
+                            <td>gap</td>
+                            <td>Avståndet mellan flexbox- eller CSS Grid-barn</td>
+                        </tr>
+                        <tr>
+                            <td>text-align</td>
+                            <td>Bestämmer justeringen av texten inom ett element.</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <article class="info-block" id="storlek">
+                    <h2>Storlek & marginal (CSS)</h2>
+                    <table>
+                        <tr>
+                            <td>width</td>
+                            <td>Specificerar bredden på ett element.</td>
+                        </tr>
+                        <tr>
+                            <td>height</td>
+                            <td>Bestämmer höjden på ett element.</td>
+                        </tr>
+                        <tr>
+                            <td>max-width</td>
+                            <td>Anger den maximala bredden som ett element kan ha.</td>
+                        </tr>
+                        <tr>
+                            <td>min-height</td>
+                            <td>Anger den minsta tillåtna höjden för ett element.</td>
+                        </tr>
+                        <tr>
+                            <td>margin</td>
+                            <td>Används för att justera avståndet utanför ett elements gränser.</td>
+                        </tr>
+                        <tr>
+                            <td>padding</td>
+                            <td>Bestämmer det inre avståndet mellan ett elements innehåll och dess gränser.</td>
+                        </tr>
+                        <tr>
+                            <td>margin-inline</td>
+                            <td>Används för att justera det inre avståndet längs den inre axeln för ett blockelement.</td>
+                        </tr>
+                    </table>
+                </article>
+
+                <article class="info-block" id="effekter">
+                    <h2>Effekter (CSS)</h2>
+                    <table>
+                        <tr>
+                            <td>object-fit</td>
+                            <td>Styr hur en bild eller video ska anpassas i sin box.</td>
+                        </tr>
+                        <tr>
+                            <td>aspect-ratio</td>
+                            <td>Specificerar en elements bredd-höjd-förhållande.</td>
+                        </tr>
+                        <tr>
+                            <td>first-child, last-child, nth-child()</td>
+                            <td>Selektorer som väljer specifika element baserat på deras position i förhållande till deras föräldraelement.</td>
+                        </tr>
+                    </table>
+                </article>
+
+            </div>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Lär dig Webbutveckling</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Hem</a></li>
+            <li class="dropdown">
+                <a href="index.html" class="dropbtn">Lär dig &#9662;</a>
+                <div class="dropdown-content">
+                    <a href="index2.html">Grunderna</a>
+                    <a href="index3.html">Historia</a>
+                    <a href="index4.html">Tillgänglighet</a>
+                    <a href="index5.html">DOM</a>
+                </div>
+            </li>
+            <li><a href="index6.html">Kontakt</a></li>
+        </ul>
+    </nav>  
+
+    <div class="side-nav-layout">
+        
+        <aside class="side-nav-sidebar">
+            <h3 class="side-nav-title">Innehåll</h3>
+            <ul class="side-nav-list">
+                <li><a href="#intro">Introduktion</a></li>
+                <li><a href="#analogi">HTML är ritningen</a></li>
+                <li><a href="#trad">Sidan som ett träd</a></li>
+                <li><a href="#skillnader">Är de samma sak?</a></li>
+                <li><a href="#viktigt">Varför är DOM viktigt?</a></li>
+            </ul>
+        </aside>
+
+        <main class="side-nav-main-content">
+            <section class="history-section">
+                <h1 class="page-title">DOM - Document Object Model</h1>
+
+                <article class="history-card" id="intro">
+                    <h2>Hur fungerar det? - En introduktion till DOM</h2>
+                    <p>När du surfar in på en webbplats laddar din webbläsare ner ett HTML-dokument. Men webbläsaren tar inte bara texten och slänger upp den på skärmen. Istället läser den igenom koden och bygger en intern, "levande" modell av sidan. Denna modell kallas för DOM – Document Object Model.</p>
+                </article>
+
+                <article class="history-card" id="analogi">
+                    <h2>HTML är ritningen, DOM är huset</h2>
+                    <p>Ett bra sätt att förstå skillnaden mellan din HTML-kod och DOM är att tänka på ett husbygge. Din HTML-kod är arkitektens ritning. Den beskriver exakt var väggarna (elementen) ska stå. DOM:en är det färdigbyggda huset. Det är den fysiska platsen där besökaren faktiskt kan gå in, öppna dörrar och tända lampor.</p>
+                </article>
+
+                <article class="history-card" id="trad">
+                    <h2>Sidan som ett träd</h2>
+                    <p>När webbläsaren bygger DOM:en organiserar den alla dina HTML-element som ett uppochnervänt träd. Detta kallas ofta för ett "DOM-träd". Varje del i trädet kallas för en nod (node).</p>
+                    <ul>
+                        <li><strong>Roten (Root):</strong> Längst upp i trädet hittar vi <code>&lt;html&gt;</code>-elementet. Det är startpunkten för allt.</li>
+                        <li><strong>Föräldrar och barn (Parents & Children):</strong> Trädet förgrenar sig. <code>&lt;html&gt;</code> innehåller <code>&lt;head&gt;</code> och <code>&lt;body&gt;</code>. Då är <code>&lt;html&gt;</code> förälder till dessa, och de är dess barn.</li>
+                        <li><strong>Syskon (Siblings):</strong> Om du har en <code>&lt;h1&gt;</code>-rubrik och en <code>&lt;p&gt;</code>-paragraf inuti din <code>&lt;body&gt;</code>, räknas rubriken och paragrafen som syskon eftersom de ligger på samma nivå i trädet.</li>
+                    </ul>
+                </article>
+
+                <article class="history-card" id="skillnader">
+                    <h2>Är HTML och DOM samma sak?</h2>
+                    <p>Nej, inte riktigt! Även om de ofta ser likadana ut finns det två stora skillnader:</p>
+                    <ul>
+                        <li><strong>Webbläsaren städar upp:</strong> Om du råkar skriva fel i din HTML, till exempel glömmer att stänga en tagg, försöker webbläsaren ofta gissa vad du menade och rättar till felet när den bygger DOM:en. DOM:en representerar alltså vad webbläsaren faktiskt visar, inte alltid exakt vad du skrev i din kodfil.</li>
+                        <li><strong>DOM kan förändras:</strong> Din HTML-fil på servern är alltid densamma tills du kodar om den. Men DOM:en kan förändras i realtid medan besökaren är på sidan!</li>
+                    </ul>
+                </article>
+
+                <article class="history-card" id="viktigt">
+                    <h2>Varför är DOM så viktigt?</h2>
+                    <p>Utan DOM hade nätet varit väldigt tråkigt. DOM fungerar nämligen som en bro mellan webbsidans innehåll och programmeringsspråk, framförallt JavaScript.</p>
+                    <p>Eftersom DOM är uppbyggt av objekt i ett träd, kan ett skript enkelt leta sig fram i trädet. JavaScript kan till exempel säga: <em>"Leta upp knappen med id 'submit', och när någon klickar på den, byt färg på bakgrunden till röd"</em>. När JavaScript ändrar något uppdateras DOM:en direkt, och webbläsaren ritar om sidan på din skärm utan att du behöver ladda om den.</p>
+                </article>
+
+            </section>
+        </main>
+    </div>
+</body>
+</html>

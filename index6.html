@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Lär dig Webbutveckling</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Hem</a></li>
+            <li class="dropdown">
+                <a href="index.html" class="dropbtn">Lär dig &#9662;</a>
+                <div class="dropdown-content">
+                    <a href="index2.html">Grunderna</a>
+                    <a href="index3.html">Historia</a>
+                    <a href="index4.html">Tillgänglighet</a>
+                    <a href="index5.html">DOM</a>
+                </div>
+            </li>
+            <li><a href="index6.html">Kontakt</a></li>
+        </ul>
+    </nav>  
+
+    <main style="max-width: 800px; margin: 40px auto; padding: 0 20px;">
+        <section class="history-section">
+            <h1 class="page-title">Kontakta oss</h1>
+
+            <article class="history-card" id="kontaktinfo">
+                <h2>Våra kontaktuppgifter</h2>
+                <p>Har du frågor om webbutveckling, HTML eller CSS? Tveka inte att höra av dig till oss!</p>
+                <ul>
+                    <li><strong>E-post:</strong> hej@lardigwebb.se</li>
+                    <li><strong>Telefon:</strong> 08-123 45 67</li>
+                    <li><strong>Adress:</strong> Webbvägen 1, 123 45 HTML-staden</li>
+                </ul>
+            </article>
+
+            <article class="history-card" id="formular">
+                <h2>Skicka ett meddelande</h2>
+                <p>Fyll i formuläret nedan så återkommer vi så snart vi kan.</p>
+                
+                <form action="#" method="POST" style="display: flex; flex-direction: column; gap: 15px; margin-top: 20px;">
+                    
+                    <div>
+                        <label for="namn" style="display: block; margin-bottom: 5px; font-weight: bold;">Namn:</label>
+                        <input type="text" id="namn" name="namn" required placeholder="Ditt fullständiga namn" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-family: inherit;">
+                    </div>
+                    
+                    <div>
+                        <label for="epost" style="display: block; margin-bottom: 5px; font-weight: bold;">E-postadress:</label>
+                        <input type="email" id="epost" name="epost" required placeholder="din.epost@exempel.se" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-family: inherit;">
+                    </div>
+                    
+                    <div>
+                        <label for="meddelande" style="display: block; margin-bottom: 5px; font-weight: bold;">Meddelande:</label>
+                        <textarea id="meddelande" name="meddelande" rows="5" required placeholder="Vad funderar du på?" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-family: inherit; resize: vertical;"></textarea>
+                    </div>
+                    
+                    <button type="submit" style="padding: 12px 20px; background-color: #007BFF; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; font-weight: bold; align-self: flex-start;">Skicka meddelande</button>
+                
+                </form>
+            </article>
+
+        </section>
+    </main>
+</body>
+</html>
